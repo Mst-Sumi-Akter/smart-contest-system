@@ -7,7 +7,7 @@ A modern platform that allows users to create, discover, participate in, and man
 ### Backend API: https://contest-hub-server-gamma-drab.vercel.app
 
 
-## Features : 
+## Features 
 
 -   **User Roles**: Admin, Contest Creator, and Normal User with dedicated dashboards.
 -   **Contest Discovery**: Browse contests by category, popularity, and search queries.
